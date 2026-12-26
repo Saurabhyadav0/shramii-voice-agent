@@ -23,6 +23,15 @@ The first FAQ question downloads a 220 MB search model.
 
 By default `LLM_MODEL=offline`, which uses keyword rules and needs no key. It only understands phrases like the ones in the mock scripts. For a real model set `LLM_MODEL=openai:<model>` and `OPENAI_API_KEY`. Other OpenAI-compatible services work through `OPENAI_BASE_URL` if the model supports JSON schema output.
 
+The saved test results used Gemini's free tier:
+
+```bash
+LLM_MODEL=openai:gemini-3.5-flash-lite
+OPENAI_API_KEY=<Gemini API key>
+OPENAI_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai/
+LLM_MAX_PER_MINUTE=12   # the free tier refuses more than 15 a minute
+```
+
 ## Commands
 
 | Command | What it does |

@@ -1,8 +1,6 @@
 # Results for the 8 test cases
 
-Written by `uv run repair-agent cases` on 2026-12-27 02:02. Model: `offline`.
-
-**This run used the offline keyword rules, not a language model.** It proves the routing, the rules and the databases. Set `LLM_MODEL` and run it again to test real language understanding.
+Written by `uv run repair-agent cases` on 2026-12-27 02:35. Model: `openai:gemini-3.5-flash-lite`.
 
 | Case | Customer behaviour | Decision | Sent to human | Saved key responses | Check |
 |---|---|---|---|---|---|

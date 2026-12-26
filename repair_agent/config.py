@@ -13,6 +13,7 @@ POSTGRES_URL = os.getenv("POSTGRES_URL", "postgresql://repair:repair@localhost:5
 MONGO_URL = os.getenv("MONGO_URL", "mongodb://localhost:27018")
 MONGO_DB = os.getenv("MONGO_DB", "repair_agent")
 LLM_MODEL = os.getenv("LLM_MODEL", "offline")
+LLM_MAX_PER_MINUTE = int(os.getenv("LLM_MAX_PER_MINUTE") or 0)   # 0 = no limit
 
 MAX_CALL_ATTEMPTS = 2   # dial again once if nobody answers
 MAX_MENU_TRIES = 3      # wrong key or silence at the menu
