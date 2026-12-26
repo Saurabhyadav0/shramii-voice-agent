@@ -1,0 +1,26 @@
+{
+  "time_slots": [["09-11", "09:00", "11:00"], ["11-13", "11:00", "13:00"], ["14-16", "14:00", "16:00"], ["16-18", "16:00", "18:00"]],
+  "technicians": [
+    {"id": "T1", "name": "Imran", "slots": ["09-11", "11-13", "16-18"]},
+    {"id": "T2", "name": "Meena", "slots": ["09-11", "11-13", "14-16", "16-18"]},
+    {"id": "T3", "name": "Ravi", "slots": ["09-11", "11-13", "14-16", "16-18"]}
+  ],
+  "visits": [
+    {"id": "V01", "name": "Anita Rao", "phone": "+91-00000-00001", "language": "en", "appliance": "washing machine", "technician": "T1", "slot": "09-11"},
+    {"id": "V02", "name": "Suresh Gupta", "phone": "+91-00000-00002", "language": "hi", "appliance": "refrigerator", "technician": "T2", "slot": "09-11"},
+    {"id": "V03", "name": "John Mathew", "phone": "+91-00000-00003", "language": "en", "appliance": "microwave", "technician": "T3", "slot": "09-11"},
+    {"id": "V04", "name": "Farah Khan", "phone": "+91-00000-00004", "language": "en", "appliance": "AC", "technician": "T1", "slot": "11-13"},
+    {"id": "V05", "name": "Rakesh Verma", "phone": "+91-00000-00005", "language": "hi", "appliance": "geyser", "technician": "T2", "slot": "11-13"},
+    {"id": "V06", "name": "Priya Nair", "phone": "+91-00000-00006", "language": "en", "appliance": "dishwasher", "technician": "T3", "slot": "11-13"},
+    {"id": "V07", "name": "Deepak Joshi", "phone": "+91-00000-00007", "language": "en", "appliance": "refrigerator", "technician": "T2", "slot": "14-16"},
+    {"id": "V08", "name": "Kavita Singh", "phone": "+91-00000-00008", "language": "hi", "appliance": "washing machine", "technician": "T3", "slot": "14-16"},
+    {"id": "V09", "name": "Arjun Mehta", "phone": "+91-00000-00009", "language": "en", "appliance": "AC", "technician": "T1", "slot": "16-18"},
+    {"id": "V10", "name": "Neha Das", "phone": "+91-00000-00010", "language": "en", "appliance": "water purifier", "technician": "T2", "slot": "16-18"}
+  ],
+  "waiting_list": [
+    {"id": "W1", "name": "Mohan Lal", "phone": "+91-00000-00011", "language": "hi", "appliance": "AC", "accepted_slots": ["09-11"]},
+    {"id": "W2", "name": "Sara Thomas", "phone": "+91-00000-00012", "language": "en", "appliance": "microwave", "accepted_slots": ["11-13"]},
+    {"id": "W3", "name": "Vikram Patel", "phone": "+91-00000-00013", "language": "en", "appliance": "geyser", "accepted_slots": ["11-13"]},
+    {"id": "W4", "name": "Lata Mishra", "phone": "+91-00000-00014", "language": "en", "appliance": "refrigerator", "accepted_slots": ["14-16", "16-18"]}
+  ]
+}

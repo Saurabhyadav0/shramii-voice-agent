@@ -1,0 +1,17 @@
+{
+  "_about": "What each mock customer does. One inner list per call attempt; null = does not answer.",
+  "V01": [["1", "It is not draining water. Landmark is near City Mall. The time is fine."]],
+  "V02": [["1", "फ्रिज ठंडा नहीं कर रहा है, घर शिव मंदिर के पास है"]],
+  "V03": [["2"]],
+  "V04": [["3", "Please come between 2 and 4. The AC is not cooling, near Metro Station Gate 2.", "Ok, 4 to 6 is fine"]],
+  "V05": [["7", "1", "Geyser se pani garam nahi ho raha, ghar bus stand ke paas hai"]],
+  "V06": [null, null],
+  "V07": [["1", "Actually, I will not be home", "I don't know yet, I will have to see", "Not sure"]],
+  "V08": [["1", "मशीन से जलने की बदबू आ रही है"]],
+  "V09": [["1", "How much will the repair cost?", "The AC is leaking water, near Lake Park"]],
+  "V10": [["1", "Do not call me again"]],
+  "W1": [["1", "एसी ठंडा नहीं कर रहा, पोस्ट ऑफिस के पास"]],
+  "W2": [null, null],
+  "W3": [["1", "The geyser is not heating, opposite Green School"]],
+  "W4": [["1", "Fridge is making noise, near Central Library. Come sometime after lunch, maybe", "2 to 4 is good"]]
+}
