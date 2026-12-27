@@ -118,10 +118,10 @@ A saved document, shortened:
 
 ## LangSmith
 
-Set `LANGSMITH_TRACING=true` and `LANGSMITH_API_KEY` in `.env`, then run `uv run repair-agent traces --share`.
+Set `LANGSMITH_TRACING=true` and `LANGSMITH_API_KEY` in `.env` (and `LANGSMITH_ENDPOINT` if the account is outside the default US region), then run `uv run repair-agent traces --share`.
 
-- Successful trace: _add link_
-- Failed trace: _add link_
+- [Successful trace](https://aws.smith.langchain.com/public/bb62808f-9241-4ef0-b3c6-a23782a5ffc9/r)
+- [Failed trace](https://aws.smith.langchain.com/public/c0ab8ae5-8988-40d3-92d3-e3335c10248e/r)
 
 The failed trace simulates a model outage. The `understand_reply` step shows the error, and the run then goes to `human_handoff`.
 

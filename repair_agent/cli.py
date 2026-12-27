@@ -3,6 +3,7 @@
 import argparse
 import json
 import logging
+import time
 import uuid
 from contextlib import contextmanager
 from datetime import datetime
@@ -218,6 +219,18 @@ def cmd_graph(args) -> None:
     print("%% whole day\n" + build_day_graph().get_graph().draw_mermaid())
 
 
+def share_when_saved(client, run_id: uuid.UUID) -> str:
+    """LangSmith needs a few seconds to save a new run. Until then, sharing it returns 404."""
+    from langsmith.utils import LangSmithNotFoundError
+
+    for _ in range(20):
+        try:
+            return client.share_run(run_id)
+        except LangSmithNotFoundError:
+            time.sleep(3)
+    raise SystemExit(f"LangSmith has not saved run {run_id}. Check the key and LANGSMITH_ENDPOINT.")
+
+
 def cmd_traces(args) -> None:
     """Run one good call and one with a simulated model outage, both traced in LangSmith."""
     from langchain_core.tracers.langchain import wait_for_all_tracers
@@ -240,7 +253,7 @@ def cmd_traces(args) -> None:
     client = Client()
     for label, run_id in ids.items():
         if args.share:
-            print(f"{label}: {client.share_run(run_id)}")
+            print(f"{label}: {share_when_saved(client, run_id)}")
         else:
             print(f"{label}: run id {run_id} (private; add --share for a public link)")
 
